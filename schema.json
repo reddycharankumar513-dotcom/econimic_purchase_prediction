@@ -1,0 +1,99 @@
+{
+  "features": [
+    "Age",
+    "Gender",
+    "Device_Type",
+    "Traffic_Source",
+    "Membership_Type",
+    "Payment_Method",
+    "Session_Duration_Min",
+    "Pages_Viewed",
+    "Products_Viewed",
+    "Cart_Items",
+    "Cart_Value_INR",
+    "Discount_Percent",
+    "Previous_Orders",
+    "Days_Since_Last_Visit",
+    "Email_Open_Rate",
+    "Customer_Rating",
+    "Returns_Last_Year"
+  ],
+  "numeric": [
+    "Age",
+    "Session_Duration_Min",
+    "Pages_Viewed",
+    "Products_Viewed",
+    "Cart_Items",
+    "Cart_Value_INR",
+    "Discount_Percent",
+    "Previous_Orders",
+    "Days_Since_Last_Visit",
+    "Email_Open_Rate",
+    "Customer_Rating",
+    "Returns_Last_Year"
+  ],
+  "categorical": [
+    "Gender",
+    "Device_Type",
+    "Traffic_Source",
+    "Membership_Type",
+    "Payment_Method"
+  ],
+  "defaults": {
+    "Age": 34.0,
+    "Session_Duration_Min": 10.83,
+    "Pages_Viewed": 7.0,
+    "Products_Viewed": 4.0,
+    "Cart_Items": 1.0,
+    "Cart_Value_INR": 1430.0749999999998,
+    "Discount_Percent": 10.91,
+    "Previous_Orders": 3.0,
+    "Days_Since_Last_Visit": 8.46,
+    "Email_Open_Rate": 0.501,
+    "Customer_Rating": 3.8,
+    "Returns_Last_Year": 0.0,
+    "Gender": "Female",
+    "Device_Type": "Mobile",
+    "Traffic_Source": "Organic",
+    "Membership_Type": "Regular",
+    "Payment_Method": "UPI"
+  },
+  "categories": {
+    "Gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "Device_Type": [
+      "Desktop",
+      "Mobile",
+      "Tablet"
+    ],
+    "Traffic_Source": [
+      "Email",
+      "Organic",
+      "Paid Ads",
+      "Referral",
+      "Social Media"
+    ],
+    "Membership_Type": [
+      "New",
+      "Premium",
+      "Regular"
+    ],
+    "Payment_Method": [
+      "Cash on Delivery",
+      "Credit Card",
+      "Debit Card",
+      "UPI",
+      "Wallet"
+    ]
+  },
+  "versions": {
+    "python": "3.13.5",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  }
+}
