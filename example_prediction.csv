@@ -1,0 +1,2 @@
+Age,Gender,Device_Type,Traffic_Source,Membership_Type,Payment_Method,Session_Duration_Min,Pages_Viewed,Products_Viewed,Cart_Items,Cart_Value_INR,Discount_Percent,Previous_Orders,Days_Since_Last_Visit,Email_Open_Rate,Customer_Rating,Returns_Last_Year,purchase_probability,prediction
+34.0,Female,Mobile,Organic,Regular,UPI,10.83,7.0,4.0,1.0,1430.0749999999998,10.91,3.0,8.46,0.501,3.8,0.0,0.6105280804613494,1
